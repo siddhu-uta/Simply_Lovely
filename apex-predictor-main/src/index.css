@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* F1 Predictor Dark Theme - High Performance Data Aesthetic */
+    --background: 0 0% 4%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 7%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 7%;
+    --popover-foreground: 0 0% 98%;
+
+    /* F1 Red - Primary action color */
+    --primary: 5 100% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Dark surface for secondary elements */
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 60%;
+
+    /* Electric Cyan - Data highlights */
+    --accent: 186 100% 50%;
+    --accent-foreground: 0 0% 7%;
+
+    /* Neon Purple - Predictions */
+    --purple: 280 100% 65%;
+    --purple-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Glassmorphism borders */
+    --border: 0 0% 20%;
+    --input: 0 0% 15%;
+    --ring: 5 100% 50%;
+
+    --radius: 0.75rem;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 5%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 5 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 0 0% 15%;
+    --sidebar-ring: 5 100% 50%;
+
+    /* Custom gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(5, 100%, 50%), hsl(5, 100%, 40%));
+    --gradient-cyan: linear-gradient(135deg, hsl(186, 100%, 50%), hsl(186, 100%, 40%));
+    --gradient-purple: linear-gradient(135deg, hsl(280, 100%, 65%), hsl(280, 100%, 55%));
+    --gradient-surface: linear-gradient(135deg, rgba(18, 18, 18, 0.8), rgba(10, 10, 10, 0.9));
+
+    /* Glow effects */
+    --glow-primary: 0 0 20px hsla(5, 100%, 50%, 0.3);
+    --glow-cyan: 0 0 20px hsla(186, 100%, 50%, 0.3);
+    --glow-purple: 0 0 20px hsla(280, 100%, 65%, 0.3);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

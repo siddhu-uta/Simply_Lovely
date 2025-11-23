@@ -1,0 +1,14 @@
+cache/
+f1_predictor/
+*.pyc
+__pycache__/
+.DS_Store
+*.pkl
+*.png
+*.jpg
+data/*.csv
+models/*.pkl
+models/*.png
+.vscode/
+.idea/
+*.log
