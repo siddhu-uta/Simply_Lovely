@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.git/
+.github/
+data/
+models/
+dist/
+node_modules/
+apex-predictor-main/node_modules/
